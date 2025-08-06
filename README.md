@@ -65,11 +65,12 @@ sudo yum install postgresql
 
 ### Option 1: Download Pre-built Binary
 
-Download the latest release for your platform from [GitHub Releases](https://github.com/yourusername/pg-migrate/releases):
+Download the latest release for your platform from [GitHub Releases](https://github.com/Deepak-coder80/pg-migrate/releases):
 
 ```bash
 # Linux/macOS
-curl -L https://github.com/yourusername/pg-migrate/releases/latest/download/pg-migrate-linux-amd64.tar.gz | tar xz
+curl -L https://github.com/Deepak-coder80/pg-migrate/releases/latest/download/<which file you need> | tar xz
+# or download from the build directory.
 sudo mv pg-migrate /usr/local/bin/
 
 # Or install to user directory
@@ -80,7 +81,7 @@ mv pg-migrate ~/.local/bin/
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/pg-migrate.git
+git clone https://github.com/Deepak-coder80/pg-migrate.git
 cd pg-migrate
 
 # Build and install
@@ -93,10 +94,10 @@ make dev
 ### Option 3: Docker
 
 ```bash
-docker pull yourusername/pg-migrate:latest
+docker pull Deepak-coder80/pg-migrate:latest
 
 # Create alias for easy use
-alias pg-migrate='docker run --rm -it yourusername/pg-migrate:latest'
+alias pg-migrate='docker run --rm -it Deepak-coder80/pg-migrate:latest'
 ```
 
 ## 🎯 Quick Start
@@ -337,7 +338,7 @@ Migration logs are written to stdout with timestamps:
 
 ```bash
 # Clone and build
-git clone https://github.com/yourusername/pg-migrate.git
+git clone https://github.com/Deepak-coder80/pg-migrate.git
 cd pg-migrate
 
 # Install dependencies
@@ -393,8 +394,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/pg-migrate/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/pg-migrate/discussions)
+- **Issues**: [GitHub Issues](https://github.com/Deepak-coder80/pg-migrate/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/Deepak-coder80/pg-migrate/discussions)
 - **Email**: your.email@example.com
 
 ---

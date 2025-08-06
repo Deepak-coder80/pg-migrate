@@ -230,3 +230,13 @@ list: ## List built binaries
 		echo "$(CYAN)Release packages:$(RESET)"; \
 		ls -la $(DIST_DIR)/; \
 	fi
+release-binaries: build ## Prepare raw binaries only for GitHub release
+	@echo "$(BLUE)Copying raw binaries to $(DIST_DIR)...$(RESET)"
+	@mkdir -p $(DIST_DIR)
+	@for file in $(BUILD_DIR)/*; do \
+		if [ -f "$$file" ]; then \
+			cp "$$file" $(DIST_DIR)/; \
+		fi; \
+	done
+	@echo "$(GREEN)Raw binaries copied to $(DIST_DIR)/$(RESET)"
+	@ls -la $(DIST_DIR)/
